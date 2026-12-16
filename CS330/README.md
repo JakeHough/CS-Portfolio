@@ -22,3 +22,6 @@ My approach to development evolved considerably throughout the milestones. I pro
 Computational graphics has expanded my understanding of what can be accomplished through programming. From an educational perspective, the skills I developed in this course will provide a foundation for exploring animation, physics, game development, and more advanced graphics techniques.
 
 From a professional perspective, this experience strengthened my problem-solving skills and demonstrated the importance of balancing functionality with visual presentation. Regardless of the area of software development I ultimately pursue, I believe the ability to approach complex problems creatively, develop solutions incrementally, and continuously refine my work will be valuable throughout my career.
+
+
+![Completed 3D Desktop Workspace](Desktop3.jpg)
